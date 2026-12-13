@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Last Days of Heat",
+      "hasCanvas": false,
+      "bodyTextLen": 40,
+      "bodyTextHash": "2501e0fffb5c305b65528bcf66c25ec263e3ad7c8d33d0ae75bfa706d9d22232",
+      "bodyTextPrefix": "LAST DAYS OF HEAT THE SUN IS ALREADY UP.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Last Days of Heat",
+      "hasCanvas": false,
+      "bodyTextLen": 40,
+      "bodyTextHash": "2501e0fffb5c305b65528bcf66c25ec263e3ad7c8d33d0ae75bfa706d9d22232",
+      "bodyTextPrefix": "LAST DAYS OF HEAT THE SUN IS ALREADY UP.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
